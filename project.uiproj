@@ -1,0 +1,6 @@
+{
+  "Name": "ExtractPDFAsImage",
+  "ProjectType": "Process",
+  "Description": "PDF Images Extractor",
+  "MainFile": "Main.xaml"
+}
